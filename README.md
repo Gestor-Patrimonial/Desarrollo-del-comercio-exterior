@@ -1,1 +1,2 @@
 # Desarrollo-del-comercio-exterior
+El desarrollo del comercio exterior entre 1900 y 1930 presenta desde el punto de vista del saldo comercial, dos fases: la primera es la que se cumple desde 1900 hasta 1920: en ella los saldos son constantemente positivos, con la excepción del correspondiente al año 1911: además, este año de saldo negativo, separa en dos etapas al período 1900/1920; los que se desenvuelven entre 1900 y 1909 y los que se desarrollan entre 1915 y 1920 en cuyos períodos los saldos comerciales alcanzan a cifras muy elevadas. 
